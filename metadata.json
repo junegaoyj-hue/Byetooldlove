@@ -1,0 +1,6 @@
+{
+  "name": "Pre-Loved Marketplace",
+  "description": "A curated resale portal for pre-loved luxury and archival goods featuring multi-currency display, seller photo listings, buyer bidding & counter-offers, 3-day reservation locks, Q&A, and direct share URLs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
